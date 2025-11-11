@@ -1,7 +1,7 @@
 __pycache__/
 *.pyc
 .env
-venv/
+test/
 .env.*
 *.sqlite3
 contact.db
